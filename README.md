@@ -15,16 +15,6 @@ I like turning business problems into working digital solutions — from data an
 **AI & No-code:** Botnoi (AI Agent Builder) · Lovable
 **Business:** Financial analysis · Company valuation
 
-## 🚀 Featured Projects
-
-| Project | What it is | Tools |
-|---|---|---|
-| [Jod Dee Smart Parking](https://github.com/iamyo-21/smart-parking) | Real-time parking booking website with APIs, connected to an AI chatbot that books and cancels spots | Lovable, Supabase, Botnoi |
-| Kae Roi (แกะรอย) | App concept for travelling to Thai series filming locations | Figma, business model |
-| TamBoon (ตามบุญ) | Charity transparency platform concept | Design thinking |
-| Taiyhai (ถ่ายให้) | On-demand photographer booking app | Figma |
-| OSP vs CBG Valuation | Company performance & valuation analysis (Osotspa vs Carabao) | Excel, Finance |
-
 ## 🌱 Also
 
 - Curator, Case of Thammasat (case competition club)
