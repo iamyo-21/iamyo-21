@@ -5,7 +5,7 @@ I like turning business problems into working digital solutions — from data an
 
 - 🎓 B.Sc. Digital Transformation & Innovation, Thammasat University (expected 2028)
 - 💼 Incoming **Data Consultant Intern** @ Bluebik (2027)
-- 📊 Data Analyst, DSCC (Thammasat data club) — data migration for a data platform project
+- 📊 Data Analyst, Data Strategy Consulting Club (DSCC), Thammasat — data migration for a data platform project
 - 🤖 Built an AI agent that books parking spots through a web API (Botnoi + Lovable)
 
 ## 🛠 Tools & Skills
